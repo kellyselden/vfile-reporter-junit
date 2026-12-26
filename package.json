@@ -38,6 +38,7 @@
   "peerDependencies": {
     "eslint": ">=8"
   },
+  "type": "module",
   "engines": {
     "node": ">=22.11"
   }
